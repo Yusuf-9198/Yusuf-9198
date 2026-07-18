@@ -1,11 +1,11 @@
 # 💫 About Me:
 
 
-* **Education:** Pursuing a B.Tech in Information Technology at NIT Srinagar with Dean's Merit recognition[cite: 1].
-* **Web Development:** Able to build responsive full-stack applications using React.js and optimize page-load performance[cite: 1].
-* **DSA & Programming:** Competent in algorithmic problem-solving and memory management using Java, C, JavaScript, and Python[cite: 1].
-* **Software Design:** Skilled in applying object-oriented design (OOP), SOLID architecture, and database management (RDBMS)[cite: 1].
-* **Growth Area:** Expanding capabilities into data science and machine learning to develop intelligent software solutions[cite: 1]. 
+* **Education:** Pursuing a B.Tech in Information Technology at NIT Srinagar with Dean's Merit recognition.
+* **Web Development:** Able to build responsive full-stack applications using React.js and optimize page-load performance.
+* **DSA & Programming:** Competent in algorithmic problem-solving and memory management using Java, C, JavaScript, and Python.
+* **Software Design:** Skilled in applying object-oriented design (OOP), SOLID architecture, and database management (RDBMS).
+* **Growth Area:** Expanding capabilities into data science and machine learning to develop intelligent software solutions. 
 
 
 ## 🌐 Socials:
