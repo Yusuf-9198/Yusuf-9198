@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Here is a pointwise summary of your profile:  Contact & ProfilesName: Mohd Yusuf Beig  Role: Software Engineering Student, Full-Stack Developer, and Problem Solver  Location: Greater Srinagar Area  Email: mohdyusufbeig786@gmail.com  Phone: +91 9198401405  Links: LinkedIn | Portfolio  Professional SummaryYou are a results-driven Computer Science student at the National Institute of Technology Srinagar.  You have demonstrated expertise in full-stack web development, object-oriented programming, and data structures.  You are proficient in Java and React, with a strong foundation in memory management, algorithmic problem-solving, and software architecture.  You are actively expanding your skillset into data science and machine learning to build intelligent, data-driven solutions.  Technical SkillsLanguages: Java, C, JavaScript, Python, HTML5, and CSS3.  Web Development: React.js, Responsive Design, DOM Manipulation, and RESTful API Integration.  Developer Tools: Git, GitHub, Visual Studio Code, IntelliJ IDEA, and VS Studio.  Core CS Fundamentals: Data Structures & Algorithms, Object-Oriented Programming, RDBMS, Database Design, and Software Architecture.  Key ProjectsFull-Stack React Web Application: Architected a responsive application that achieved a 40% page load improvement through component optimization and lazy loading, while integrating RESTful APIs.  Java Data Structure Implementation: Developed a comprehensive DSA library in Java featuring $O(n \log n)$ sorting efficiency, implementing AVL trees, heaps, and graph algorithms with 100% unit test coverage.  C Programming Application: Built a memory-efficient application demonstrating pointer manipulation and system-level programming with optimal resource utilization and minimal heap fragmentation.  EducationB.Tech in Information Technology: National Institute of Technology Srinagar (August 2024 – July 2028).  Class 12th (CBSE Board): Vivekanand Shishu Kunj Senior Secondary School, focusing on Physics, Chemistry, and Mathematics (2022–2023).  Certifications & AchievementsEarned Dean's Merit Recognition for Technical Excellence at NIT Srinagar.  Proficient in Object-Oriented Design Principles and SOLID Architecture.  Active competitive programmer with a core focus on algorithmic problem-solving.  Contributes actively to open-source projects and the broader technical community.  
 
-<!--
-**Yusuf-9198/Yusuf-9198** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/muhammad._.yousuf788) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mohd Yusuf Beig) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Mirzayusuf1290) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohdyusufbeig786@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Yusuf-9198&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Yusuf-9198&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Yusuf-9198&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Yusuf-9198&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
