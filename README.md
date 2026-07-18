@@ -1,8 +1,11 @@
 # 💫 About Me:
-Profile & Education: Mohd Yusuf Beig is an IT student at NIT Srinagar (2024–2028) and recipient of the Dean's Merit Recognition.  
-Core Expertise: Highly proficient in full-stack web development, data structures, algorithms, and object-oriented programming.  
-Technical Toolkit: Skilled in Java, C, JavaScript, Python, React.js, REST APIs, Git, and RDBMS.  Key Projects: Developed an optimized React app with 40% faster loads, an $O(n \log n)$ Java DSA library, and a memory-efficient C program. 
-Aspirations & Community: Actively expanding into data science and machine learning while regularly contributing to competitive programming and open-source projects.  
+
+
+* **Education:** Pursuing a B.Tech in Information Technology at NIT Srinagar with Dean's Merit recognition[cite: 1].
+* **Web Development:** Able to build responsive full-stack applications using React.js and optimize page-load performance[cite: 1].
+* **DSA & Programming:** Competent in algorithmic problem-solving and memory management using Java, C, JavaScript, and Python[cite: 1].
+* **Software Design:** Skilled in applying object-oriented design (OOP), SOLID architecture, and database management (RDBMS)[cite: 1].
+* **Growth Area:** Expanding capabilities into data science and machine learning to develop intelligent software solutions[cite: 1]. 
 
 
 ## 🌐 Socials:
